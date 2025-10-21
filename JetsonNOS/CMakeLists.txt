@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.13)
 project (darknetp LANGUAGES C CXX)
-option(DARKNET_GPU "Enable OpenCL support" OFF)
+option(DARKNET_GPU "Enable OpenCL support" ON)
 set(THREADS_PREFER_PTHREAD_FLAG ON)
 set(PROJECT_VERSION 1.0.0)
 set(CMAKE_CXX_STANDARD 11)
